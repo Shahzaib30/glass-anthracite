@@ -1,0 +1,22 @@
+# Python dependencies for scripts/setup-ai-env.sh
+# Uncomment or edit as needed.
+numpy
+pandas
+jupyter
+torch
+scikit-learn
+ollama
+huggingface-hub
+transformers
+datasets
+accelerate
+sentence-transformers
+faiss-cpu
+chromadb
+openai
+langchain
+langchain-community
+langchain-core
+python-dotenv
+tiktoken
+

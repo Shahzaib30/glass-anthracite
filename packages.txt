@@ -1,0 +1,42 @@
+# Core utilities
+base-devel
+git
+curl
+wget
+rsync
+unzip
+zip
+tree
+ripgrep
+fd
+
+# Wayland / Hyprland stack
+hyprland
+hyprpaper
+waybar
+wofi
+wl-clipboard
+grim
+slurp
+swww
+
+# Terminal / shell / editor
+alacritty
+zsh
+neovim
+tmux
+btop
+
+# File manager and desktop tools
+thunar
+nwg-look
+
+# Optional apps
+obsidian
+spotify-launcher
+code
+vlc
+
+# VS Code package note:
+# Use only one of these: code OR aur:visual-studio-code-bin
+
