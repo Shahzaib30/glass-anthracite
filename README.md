@@ -78,7 +78,7 @@ The installer now auto-skips the conflicting counterpart when possible.
 
 | Neovim | LazyVim |
 |---|---|
-| ![Neovim](screenshots/neovim.png) | ![LazyVim](screenshots/lazyvim.png) |
+| !(screenshots/neovim.png) | ![LazyVim](screenshots/lazyvim.png) |
 
 | VS Code | Spotify |
 |---|---|
