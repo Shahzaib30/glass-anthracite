@@ -1,22 +1,38 @@
-# Python dependencies for scripts/setup-ai-env.sh
-# Uncomment or edit as needed.
+# Data Science & Visualization
 numpy
 pandas
-jupyter
-torch
+matplotlib
+seaborn
+
+# Machine Learning & Audio/Vision
 scikit-learn
+librosa
+opencv-python
+
+# Deep Learning (Core)
+torch
+torchvision
+torchaudio
+
+# LLM & Generative AI
 ollama
 huggingface-hub
 transformers
 datasets
 accelerate
+bitsandbytes
+peft
+
+# RAG & Vector DBs
 sentence-transformers
 faiss-cpu
 chromadb
-openai
 langchain
 langchain-community
 langchain-core
+
+# Utilities
 python-dotenv
 tiktoken
-
+jupyter
+tqdm
