@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=Glass Anthracite
+Description=Blurred wallpaper with a dark glass card
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=glass-anthracite
+QtVersion=6

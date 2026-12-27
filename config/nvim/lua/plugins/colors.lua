@@ -24,4 +24,13 @@ return {
     },
   },
   { "LazyVim/LazyVim", opts = { colorscheme = "tokyonight" } },
+  -- Snacks paints terminals with NormalFloat (solid). Use the clear editor background for Claude.
+  {
+    "coder/claudecode.nvim",
+    opts = {
+      terminal = {
+        snacks_win_opts = { wo = { winhighlight = "Normal:Normal,NormalNC:NormalNC" } },
+      },
+    },
+  },
 }

@@ -1,8 +1,12 @@
-# arch-ai-setup
+# Glass Anthracite
 
-My Arch Linux desktop: Hyprland with blurred dark glass, built for daily development.
+My Arch Linux desktop: Hyprland with blurred dark glass, built for daily development. No GNOME needed.
 
 ![Desktop](screenshots/desktop.jpg)
+
+## Login screen
+
+![Login screen](screenshots/login.jpg)
 
 | Terminal and Neovim | Files |
 |---|---|
@@ -23,6 +27,9 @@ My Arch Linux desktop: Hyprland with blurred dark glass, built for daily develop
 | Terminal | Ghostty | `config/ghostty` |
 | Editor | Neovim (LazyVim with Claude Code) | `config/nvim` |
 | File manager | Thunar | `themes/Glass-Anthracite` |
+| GTK apps (Thunar, BleachBit, xarchiver) | Glass Anthracite theme | `themes/Glass-Anthracite` |
+| Login screen | SDDM | `themes/sddm/glass-anthracite` |
+| Apps | imv, VLC, xarchiver, Neovim for text | `local` |
 
 Also: hyprlock, hypridle, hyprpaper, clipboard history, screenshots, screen recording,
 night light, and Wi-Fi, Bluetooth and power menus.
@@ -35,7 +42,8 @@ For Arch Linux with Hyprland 0.55 or newer.
 git clone https://github.com/Shahzaib30/arch-ai-setup.git
 cd arch-ai-setup
 ./install.sh --dry-run   # see what would change
-./install.sh
+./install.sh             # packages and configs
+./install.sh --sddm      # also set up the login screen
 ```
 
 Files that would be overwritten are first copied to `~/.cache/arch-ai-setup-backups/`.

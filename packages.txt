@@ -41,6 +41,23 @@ pipewire
 wireplumber
 power-profiles-daemon
 
+# Apps
+thunar-archive-plugin
+xarchiver
+imv
+vlc
+vlc-plugins-all
+bleachbit
+pavucontrol
+nwg-look
+gparted
+xorg-xhost
+gnome-keyring
+
+# Login screen
+sddm
+qt6-declarative
+
 # Fonts
 ttf-jetbrains-mono-nerd
 ttf-dejavu

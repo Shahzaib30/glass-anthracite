@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Neovim (Ghostty)
+Exec=ghostty --gtk-single-instance=false --gtk-custom-css=@HOME@/.config/ghostty/hyprland.css --gtk-titlebar-style=native -e nvim %F
+Icon=nvim
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/markdown;text/x-python;application/x-shellscript;application/json;application/x-yaml;text/x-lua;

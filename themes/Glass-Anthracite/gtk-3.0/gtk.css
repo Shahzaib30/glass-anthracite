@@ -51,3 +51,34 @@ headerbar button.titlebutton {
   min-width: 0; min-height: 0; margin: 0; padding: 0; border: none;
   opacity: 0; -gtk-icon-transform: scale(0);
 }
+
+/* text areas, such as BleachBit's log */
+window.background textview, window.background textview text {
+  background-color: transparent;
+  color: #CCDBE3;
+}
+
+/* unfocused and disabled states: stay glass, no grey boxes */
+window.background.csd textview:backdrop, window.background.csd textview text:backdrop,
+window.background.csd textview:disabled, window.background.csd textview text:disabled,
+window.background.csd scrolledwindow textview, window.background.csd scrolledwindow textview:backdrop text {
+  background-color: transparent;
+  background-image: none;
+  color: #CCDBE3;
+}
+window.background.csd headerbar.titlebar button, window.background.csd headerbar.titlebar button:backdrop,
+window.background.csd headerbar.titlebar button:disabled, window.background.csd headerbar.titlebar button:disabled:backdrop,
+window.background.csd toolbar button:backdrop, window.background.csd toolbar button:disabled {
+  background: transparent;
+  background-image: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+window.background.csd headerbar.titlebar button:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+window.background scrollbar, window.background scrollbar:backdrop,
+window.background scrollbar trough, window.background scrollbar contents {
+  background: transparent;
+  border: none;
+}

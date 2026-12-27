@@ -3,3 +3,4 @@
 .DS_Store
 wallpapers/*
 !wallpapers/README.md
+themes/sddm/*/background.jpg
