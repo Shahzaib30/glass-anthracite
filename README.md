@@ -4,6 +4,14 @@ My Arch Linux desktop: Hyprland with blurred dark glass, built for daily develop
 
 ![Desktop](screenshots/desktop.jpg)
 
+| Terminal and Neovim | Files |
+|---|---|
+| ![Terminal and Neovim](screenshots/terminal-neovim.jpg) | ![Thunar](screenshots/files.jpg) |
+
+| App launcher | Wallpaper picker |
+|---|---|
+| ![Launcher](screenshots/launcher.jpg) | ![Wallpaper picker](screenshots/wallpaper-picker.jpg) |
+
 ## What's inside
 
 | Part | Tool | Config |
