@@ -1,0 +1,320 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 38,
+  "spacing": 0,
+  "modules-left": [
+    "custom/logo",
+    "hyprland/workspaces",
+    "group/tools",
+    "group/toggles",
+    "group/dev",
+    "mpris"
+  ],
+  "modules-center": [
+    "group/middle"
+  ],
+  "modules-right": [
+    "group/stats",
+    "group/net",
+    "group/system",
+    "custom/power"
+  ],
+  "custom/logo": {
+    "format": "󰣇",
+    "on-click": "fuzzel",
+    "tooltip": false,
+    "on-click-right": "$HOME/.config/hypr/wallpaper.sh"
+  },
+  "hyprland/workspaces": {
+    "format": "",
+    "persistent-workspaces": {
+      "*": 3
+    }
+  },
+  "clock": {
+    "format": "{:%a %b %d   %I:%M %p}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+  "memory": {
+    "format": "󰍛  RAM {used:0.1f}/{total:0.0f}G",
+    "interval": 5,
+    "states": {
+      "warning": 80,
+      "critical": 92
+    },
+    "tooltip-format": "{percentage}% used, {avail:0.1f} GB free\nSwap {swapUsed:0.1f} GB",
+    "on-click": "ghostty -e top"
+  },
+  "network#speed": {
+    "format": "󰇚  {bandwidthDownBytes}",
+    "interval": 5,
+    "tooltip": false,
+    "min-length": 10,
+    "align": 0
+  },
+  "tray": {
+    "spacing": 10,
+    "icon-size": 16
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󰅶",
+      "deactivated": "󰾪"
+    }
+  },
+  "group/system": {
+    "orientation": "horizontal",
+    "modules": [
+      "bluetooth",
+      "network",
+      "wireplumber",
+      "backlight",
+      "power-profiles-daemon",
+      "battery"
+    ]
+  },
+  "network": {
+    "format-wifi": "󰤨",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "tooltip-format": "{essid}  {signalStrength}%",
+    "on-click": "$HOME/.config/waybar/wifi-menu.sh",
+    "on-click-right": "nm-connection-editor"
+  },
+  "wireplumber": {
+    "format": "{icon}",
+    "format-muted": "󰖁",
+    "format-icons": [
+      "󰕿",
+      "󰖀",
+      "󰕾"
+    ],
+    "tooltip-format": "Volume {volume}%",
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "battery": {
+    "states": {
+      "warning": 25,
+      "critical": 10
+    },
+    "format": "{icon} {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-icons": [
+      "󰁺",
+      "󰁼",
+      "󰁾",
+      "󰂀",
+      "󰁹"
+    ],
+    "tooltip-format": "{timeTo}\n{capacity}% , {power:0.1f} W"
+  },
+  "custom/power": {
+    "format": "󰐥",
+    "on-click": "$HOME/.config/waybar/power-menu.sh",
+    "tooltip": false
+  },
+  "cpu": {
+    "format": "󰻠  CPU {usage}%",
+    "interval": 3,
+    "states": {
+      "warning": 80,
+      "critical": 95
+    },
+    "on-click": "ghostty -e top"
+  },
+  "temperature": {
+    "hwmon-path": "/sys/devices/pci0000:00/0000:00:18.3/hwmon/hwmon3/temp1_input",
+    "format": "󰔏  {temperatureC}°",
+    "critical-threshold": 85,
+    "interval": 5
+  },
+  "disk": {
+    "path": "/",
+    "format": "󰋊  Disk {specific_used:0.0f}/{specific_total:0.0f}G",
+    "unit": "GiB",
+    "interval": 30,
+    "states": {
+      "warning": 80,
+      "critical": 92
+    },
+    "tooltip-format": "{used} used of {total}, {free} free ({percentage_used}%)"
+  },
+  "custom/docker": {
+    "exec": "$HOME/.config/waybar/docker.sh",
+    "return-type": "json",
+    "interval": 10,
+    "format": "󰡨  {}",
+    "on-click": "ghostty -e sh -c 'docker ps; echo; echo Press Enter to close; read x'"
+  },
+  "backlight": {
+    "format": "󰃠  {percent}%",
+    "tooltip-format": "Brightness {percent}% (scroll to change)",
+    "scroll-step": 5
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "format-icons": {
+      "default": "󰗑",
+      "power-saver": "󰌪",
+      "balanced": "󰗑",
+      "performance": "󰓅"
+    },
+    "tooltip-format": "Power mode: {profile} (click to change)"
+  },
+  "custom/clipboard": {
+    "format": "󰅌",
+    "tooltip": true,
+    "tooltip-format": "Clipboard history (right-click to clear)",
+    "on-click": "$HOME/.config/waybar/clipboard.sh",
+    "on-click-right": "$HOME/.config/waybar/clipboard.sh clear"
+  },
+  "custom/notifications": {
+    "exec": "$HOME/.config/waybar/notifications.sh",
+    "return-type": "json",
+    "interval": "once",
+    "signal": 8,
+    "format": "{}",
+    "on-click": "$HOME/.config/waybar/notifications.sh toggle"
+  },
+  "bluetooth": {
+    "format": "󰂯",
+    "format-off": "󰂲",
+    "format-disabled": "󰂲",
+    "format-connected": "󰂱",
+    "tooltip-format": "Bluetooth {status}",
+    "tooltip-format-connected": "{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "on-click": "$HOME/.config/waybar/bluetooth-menu.sh"
+  },
+  "custom/vpn": {
+    "exec": "$HOME/.config/waybar/vpn.sh",
+    "return-type": "json",
+    "interval": 5,
+    "format": "{}",
+    "on-click": "protonvpn-app"
+  },
+  "custom/screenshot": {
+    "format": "󰄀",
+    "tooltip-format": "Screenshot: click for area, right-click for full screen (PrtSc)",
+    "on-click": "$HOME/.config/waybar/screenshot.sh",
+    "on-click-right": "$HOME/.config/waybar/screenshot.sh full"
+  },
+  "custom/picker": {
+    "format": "󰈊",
+    "tooltip-format": "Pick a color from the screen",
+    "on-click": "$HOME/.config/waybar/picker.sh"
+  },
+  "custom/updates": {
+    "exec": "$HOME/.config/waybar/updates.sh",
+    "return-type": "json",
+    "interval": 3600,
+    "format": "{}",
+    "on-click": "ghostty -e sh -c 'sudo pacman -Syu; echo; echo Press Enter to close; read x'"
+  },
+  "mpris": {
+    "format": "{status_icon}  {dynamic}",
+    "dynamic-order": [
+      "title"
+    ],
+    "dynamic-len": 22,
+    "status-icons": {
+      "playing": "󰏤",
+      "paused": "󰐊",
+      "stopped": "󰓛"
+    },
+    "tooltip-format": "{title}\n{artist}"
+  },
+  "custom/record": {
+    "exec": "$HOME/.config/waybar/record.sh",
+    "return-type": "json",
+    "interval": "once",
+    "signal": 9,
+    "format": "{}",
+    "on-click": "$HOME/.config/waybar/record.sh toggle",
+    "on-click-right": "$HOME/.config/waybar/record.sh toggle full"
+  },
+  "custom/note": {
+    "format": "󰎚",
+    "tooltip-format": "Open your notes in Neovim",
+    "on-click": "sh -c 'mkdir -p \"$HOME/Notes\" && ghostty -e nvim \"$HOME/Notes/notes.md\"'"
+  },
+  "custom/nightlight": {
+    "exec": "$HOME/.config/waybar/nightlight.sh",
+    "return-type": "json",
+    "interval": "once",
+    "signal": 10,
+    "format": "{}",
+    "on-click": "$HOME/.config/waybar/nightlight.sh toggle"
+  },
+  "pulseaudio#mic": {
+    "format": "{format_source}",
+    "format-source": "󰍬",
+    "format-source-muted": "󰍭",
+    "tooltip-format": "Microphone: click to mute",
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"
+  },
+  "custom/lock": {
+    "format": "󰌾",
+    "tooltip-format": "Lock screen (Super+L)",
+    "on-click": "loginctl lock-session"
+  },
+  "custom/weather": {
+    "exec": "$HOME/.config/waybar/weather.sh",
+    "return-type": "json",
+    "interval": 1800,
+    "format": "{}"
+  },
+  "group/tools": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/clipboard",
+      "custom/screenshot",
+      "custom/picker",
+      "custom/record",
+      "custom/note"
+    ]
+  },
+  "group/toggles": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/notifications",
+      "custom/nightlight",
+      "pulseaudio#mic",
+      "idle_inhibitor",
+      "custom/lock"
+    ]
+  },
+  "group/dev": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/updates",
+      "custom/docker",
+      "network#speed"
+    ]
+  },
+  "group/middle": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/weather",
+      "clock"
+    ]
+  },
+  "group/stats": {
+    "orientation": "horizontal",
+    "modules": [
+      "cpu",
+      "temperature",
+      "memory",
+      "disk"
+    ]
+  },
+  "group/net": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/vpn",
+      "tray"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+/* One height, one spacing; items sit in rounded groups */
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+window#waybar { background: transparent; color: #CCDBE3; }
+tooltip { background: #212121; border: 1px solid #3c3c3c; border-radius: 12px; }
+
+/* the groups (and the single buttons) */
+#custom-logo, #workspaces, #tools, #toggles, #dev, #mpris, #middle, #stats, #net, #system, #custom-power {
+  margin: 5px 3px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: rgba(21, 23, 25, 0.82); /* dark behind the text on any wallpaper */
+}
+#custom-logo { margin-left: 8px; padding: 0 12px 0 10px; font-size: 17px; color: #1793D1; }
+#custom-power { margin-right: 8px; padding: 0 13px 0 11px; color: #f07178; }
+
+/* every item inside a group gets the same room */
+#tools label, #toggles label, #toggles #idle_inhibitor,
+#dev label, #middle label, #stats label, #net label, #system label {
+  padding: 0 7px;
+  border-radius: 999px;
+}
+#tools label, #toggles label { min-width: 16px; font-size: 14px; }
+#mpris { padding: 0 12px; color: #C3E88D; }
+#tray { padding: 0 7px; }
+
+#tools label:hover, #toggles label:hover, #custom-logo:hover, #custom-power:hover, #mpris:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* workspace dots */
+#workspaces { padding: 0 6px; }
+#workspaces button label { font-size: 1px; }
+#workspaces button {
+  min-width: 8px;
+  min-height: 8px;
+  margin: 10px 3px;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.4);
+}
+#workspaces button.active { min-width: 24px; background: #ffffff; }
+
+/* one color per item */
+#custom-clipboard { color: #FFCB6B; }
+#custom-screenshot { color: #89DDFF; }
+#custom-picker { color: #FF9CAC; }
+#custom-record { color: #f07178; }
+#custom-record.on { background: #F44336; color: #ffffff; }
+#custom-note { color: #C3E88D; }
+#custom-notifications.on { color: #C792EA; }
+#custom-notifications.dnd { color: #FFCB6B; }
+#custom-nightlight.off { color: #9fb0b8; }
+#custom-nightlight.on { color: #FFCB6B; }
+#pulseaudio.mic { color: #C3E88D; }
+#pulseaudio.mic.source-muted { color: #f07178; }
+#idle_inhibitor { color: #9fb0b8; }
+#idle_inhibitor.activated { color: #66BB6A; }
+#custom-lock { color: #82AAFF; }
+#custom-updates { color: #F78C6C; }
+#custom-docker { color: #38BDF8; }
+#network.speed { color: #89DDFF; }
+#custom-weather { color: #FFCB6B; }
+#clock { color: #ffffff; }
+#cpu { color: #82AAFF; }
+#temperature { color: #F78C6C; }
+#memory { color: #C792EA; }
+#disk { color: #FFCB6B; }
+#custom-vpn.on { color: #C3E88D; }
+#custom-vpn.off { color: #8a8f93; }
+#bluetooth { color: #82AAFF; }
+#network { color: #89DDFF; }
+#wireplumber { color: #C792EA; }
+#backlight { color: #FFCB6B; }
+#power-profiles-daemon.power-saver { color: #66BB6A; }
+#power-profiles-daemon.performance { color: #FBC02D; }
+#battery { color: #C3E88D; }
+#battery.warning:not(.charging) { color: #FBC02D; }
+
+/* high usage: filled, so it stands out */
+#cpu.warning, #memory.warning, #disk.warning { background: #FFCB6B; color: #151719; }
+#cpu.critical, #memory.critical, #disk.critical, #temperature.critical, #battery.critical:not(.charging) { background: #F44336; color: #ffffff; }

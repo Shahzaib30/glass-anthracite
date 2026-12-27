@@ -1,0 +1,16 @@
+/* Title and tab bar: same color and opacity as the terminal */
+toolbarview > .top-bar {
+  background-color: alpha(#151719, 0.80);
+}
+
+toolbarview > .top-bar headerbar,
+toolbarview > .top-bar tabbar,
+toolbarview > .top-bar tabbar > revealer > box,
+/* the middle: Ghostty paints these solid */
+toolbarview > .top-bar windowhandle,
+toolbarview > .top-bar windowhandle:backdrop,
+toolbarview > .top-bar tabbar tabbox,
+toolbarview > .top-bar tabbar tab {
+  background-color: transparent;
+  box-shadow: none;
+}

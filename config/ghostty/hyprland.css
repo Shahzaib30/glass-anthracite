@@ -1,0 +1,10 @@
+/* Hyprland only: no minimize / maximize / close buttons */
+windowcontrols, windowcontrols button {
+  min-width: 0; min-height: 0; margin: 0; padding: 0; opacity: 0;
+}
+windowcontrols image { -gtk-icon-size: 0; }
+
+/* Ghostty only blurs the area below its bars, so keep the tab bar solid */
+window toolbarview > revealer > windowhandle, window headerbar, window tabbar, window tabbar .box, window tabbar tabbox {
+  background-color: #151719;
+}

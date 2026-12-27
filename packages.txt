@@ -1,42 +1,46 @@
-# Core utilities
-base-devel
+# Desktop
+hyprland
+hyprpaper
+hyprlock
+hypridle
+hyprpicker
+hyprsunset
+hyprpolkitagent
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+waybar
+fuzzel
+mako
+
+# Terminal, editor, files
+ghostty
+neovim
+thunar
+gvfs
+fastfetch
 git
-curl
-wget
-rsync
-unzip
-zip
-tree
 ripgrep
 fd
 
-# Wayland / Hyprland stack
-hyprland
-hyprpaper
-waybar
-wofi
+# Tools used by the scripts and key bindings
 wl-clipboard
+cliphist
 grim
 slurp
-swww
+wf-recorder
+brightnessctl
+playerctl
+libnotify
+imagemagick
+curl
+pacman-contrib
+networkmanager
+bluez
+bluez-utils
+pipewire
+wireplumber
+power-profiles-daemon
 
-# Terminal / shell / editor
-alacritty
-zsh
-neovim
-tmux
-btop
-
-# File manager and desktop tools
-thunar
-nwg-look
-
-# Optional apps
-obsidian
-spotify-launcher
-code
-vlc
-
-# VS Code package note:
-# Use only one of these: code OR aur:visual-studio-code-bin
-
+# Fonts
+ttf-jetbrains-mono-nerd
+ttf-dejavu

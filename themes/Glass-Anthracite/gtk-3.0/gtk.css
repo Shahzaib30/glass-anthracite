@@ -1,0 +1,53 @@
+/* Thunar in Hyprland only, styled to match Ghostty */
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+
+* { font-family: "DejaVu Sans"; font-size: 10.5pt; }
+
+window.background, window.background:backdrop {
+  background: rgba(21, 23, 25, 0.80);
+  color: #CCDBE3;
+}
+
+window.background headerbar, window.background headerbar:backdrop,
+window.background toolbar, window.background menubar, window.background box,
+window.background grid, window.background paned, window.background stack,
+window.background notebook, window.background notebook > header,
+window.background notebook > stack, window.background scrolledwindow,
+window.background viewport, window.background statusbar,
+window.background .view, window.background .view:backdrop,
+window.background .sidebar, window.background treeview.view {
+  background-color: transparent;
+  background-image: none;
+  border-color: rgba(52, 54, 56, 0.6);
+  box-shadow: none;
+  color: #CCDBE3;
+  text-shadow: none;
+}
+
+headerbar { min-height: 40px; }
+headerbar button, toolbar button {
+  background: transparent; background-image: none; border: none; box-shadow: none; border-radius: 10px;
+}
+headerbar button:hover, toolbar button:hover { background: rgba(255, 255, 255, 0.10); }
+headerbar entry, toolbar entry {
+  background: rgba(255, 255, 255, 0.07); border: none; box-shadow: none; border-radius: 10px; color: #CCDBE3;
+}
+
+window.background .view:selected, window.background .view:selected:focus,
+window.background treeview.view:selected, window.background .sidebar .view:selected {
+  background-color: rgba(130, 170, 255, 0.28);
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+menu, .menu, popover.background {
+  background: #151719; color: #CCDBE3; border: 1px solid #343638; border-radius: 10px;
+}
+
+decoration, decoration:backdrop { box-shadow: none; border: none; margin: 0; border-radius: 0; }
+
+/* no minimize / maximize / close buttons */
+headerbar button.titlebutton {
+  min-width: 0; min-height: 0; margin: 0; padding: 0; border: none;
+  opacity: 0; -gtk-icon-transform: scale(0);
+}

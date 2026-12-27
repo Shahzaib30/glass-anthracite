@@ -1,0 +1,30 @@
+font=JetBrainsMono Nerd Font 11
+background-color=#151719cc
+text-color=#CCDBE3
+border-color=#343638
+border-size=1
+border-radius=12
+padding=12
+margin=10
+width=360
+default-timeout=6000
+
+[urgency=critical]
+border-color=#f07178
+default-timeout=0
+
+[mode=do-not-disturb]
+invisible=1
+
+# volume and brightness bar: bottom center
+[app-name=osd]
+anchor=bottom-center
+layer=overlay
+width=300
+margin=60
+text-alignment=center
+progress-color=over #82aaff66
+history=0
+
+[mode=do-not-disturb app-name=osd]
+invisible=0
