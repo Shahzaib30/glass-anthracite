@@ -4,6 +4,11 @@ My Arch Linux desktop: Hyprland with blurred dark glass, built for daily develop
 
 ![Desktop](screenshots/desktop.jpg)
 
+## VS Code, Chrome and shell
+
+The matching VS Code theme, Chrome theme and zsh colors are in
+[glass-anthracite-vscode](https://github.com/Shahzaib30/glass-anthracite-vscode).
+
 ## Login screen
 
 ![Login screen](screenshots/login.jpg)
