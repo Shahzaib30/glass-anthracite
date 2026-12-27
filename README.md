@@ -39,14 +39,14 @@ night light, and Wi-Fi, Bluetooth and power menus.
 For Arch Linux with Hyprland 0.55 or newer.
 
 ```bash
-git clone https://github.com/Shahzaib30/arch-ai-setup.git
-cd arch-ai-setup
+git clone https://github.com/Shahzaib30/glass-anthracite.git
+cd glass-anthracite
 ./install.sh --dry-run   # see what would change
 ./install.sh             # packages and configs
 ./install.sh --sddm      # also set up the login screen
 ```
 
-Files that would be overwritten are first copied to `~/.cache/arch-ai-setup-backups/`.
+Files that would be overwritten are first copied to `~/.cache/glass-anthracite-backups/`.
 Use `--skip-packages` to copy only the configs.
 
 ### Not installed for you

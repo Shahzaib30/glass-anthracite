@@ -4,7 +4,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-backup="$HOME/.cache/arch-ai-setup-backups/$(date +%Y%m%d-%H%M%S)"
+backup="$HOME/.cache/glass-anthracite-backups/$(date +%Y%m%d-%H%M%S)"
 dry=false
 packages=true
 loginscreen=false
