@@ -79,7 +79,12 @@
     "format-wifi": "󰤨",
     "format-ethernet": "󰈀",
     "format-disconnected": "󰤭",
+    "format-disabled": "󰖪",
+    "format": "󰤭",
     "tooltip-format": "{essid}  {signalStrength}%",
+    "tooltip-format-ethernet": "{ifname}",
+    "tooltip-format-disconnected": "Not connected (click to choose a network)",
+    "tooltip-format-disabled": "Wi-Fi is off (click to turn it on)",
     "on-click": "$HOME/.config/waybar/wifi-menu.sh",
     "on-click-right": "nm-connection-editor"
   },

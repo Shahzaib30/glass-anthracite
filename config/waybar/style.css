@@ -78,6 +78,7 @@ tooltip { background: #212121; border: 1px solid #3c3c3c; border-radius: 12px; }
 #custom-vpn.off { color: #8a8f93; }
 #bluetooth { color: #82AAFF; }
 #network { color: #89DDFF; }
+#network.disabled, #network.disconnected { color: #8a8f93; }
 #wireplumber { color: #C792EA; }
 #backlight { color: #FFCB6B; }
 #power-profiles-daemon.power-saver { color: #66BB6A; }
